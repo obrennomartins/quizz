@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "myapp": {
+    "quizz": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -42,6 +42,7 @@
                   "maximumError": "8kB"
                 }
               ],
+              "outputPath": "dist/quizz",
               "outputHashing": "all"
             },
             "development": {
@@ -56,10 +57,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "myapp:build:production"
+              "buildTarget": "quizz:build:production"
             },
             "development": {
-              "buildTarget": "myapp:build:development"
+              "buildTarget": "quizz:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -88,5 +89,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }
